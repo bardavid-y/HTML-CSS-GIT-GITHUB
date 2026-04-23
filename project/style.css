@@ -1,0 +1,298 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Sekuya&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap');
+*{
+    margin: 10;
+    box-sizing: border-box;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color:#648089 ;
+    font-family: "Sekuya", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(255, 255, 255);
+}
+
+header{
+    text-align: center;
+}
+header h1{
+padding: 20px;
+
+
+}
+
+header p {
+ margin-bottom: 10px;
+}
+
+section{
+    text-align: center;
+    font-style:italic ;
+    
+}
+.first-section{
+    height: 100%;
+    text-align: center;
+    color: rgb(30, 1, 116);
+  
+    
+}
+.first-section button{
+  
+}
+.first-section h2{
+margin-bottom: 10px;
+
+}
+.first-section a{
+    text-decoration: none; /* Removes the underline */
+    color: #ffffff;
+    border: 1px;
+    border : 3px solid rgb(202, 45, 31);
+    padding: 8px 16px;
+    border-radius: 5px; 
+    
+  
+    
+
+    
+}
+.first-section a:hover {
+  background-color: #667481; /* Lighter background color */
+  color: #3498db;            /* Changes text to a nice bright blue */
+  border-radius: 5px; /* Slightly rounded corners on hover */
+  transition: all 0.1s ease; /* Makes the hover effect smooth */
+  padding: 8px 16px;
+
+}
+.first-section img{
+    width: 60%;
+    border-radius: 20px;
+    border : 5px solid rgb(18, 10, 1);
+    margin: 30px 0;
+}
+
+
+
+.sec-section{
+    height: 100%;
+    text-align: left;
+    color: rgb(137, 158, 16);
+    background-color:#cfd4d5 ;
+    justify-items: center;
+    border-radius: 7px;
+    border : 1px solid rgb(18, 10, 1);
+    padding: 30px;
+
+}
+.sec-section h2{
+     text-align: center;
+     margin-top: 20px;
+     padding: top 30px;
+     color: rgb(30, 1, 116)
+     
+
+     
+}
+
+.bu-wa{
+margin: 20px;
+
+}
+.bu-wa .dark-btn{
+   
+    background-color: rgb(150, 207, 188);
+    border: none;
+    padding: 7px 30px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+
+
+
+}
+.bu-wa .yellow-btn{
+    background-color: rgb(169, 131, 232);
+    border: none;
+    padding: 7px 30px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    
+}
+
+.bu-wa .dark-btn:hover{
+    background-color: rgb(107, 204, 172);
+     box-shadow: 0px 4px 8px rgba(0, 0, 0, 1);
+}
+.bu-wa .yellow-btn:hover{
+    background-color: rgb(124, 70, 210);
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 1);
+}
+
+
+
+.git-explantion p{
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border : 1px solid rgb(18, 10, 1);
+    border-radius: 7px;
+    gap: 20px;
+
+}
+.git-explantion{
+    display: flex;
+    gap: 10px;
+    justify-content: center; 
+    
+
+}
+.explan-github P{
+
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 200;
+    color: rgb(186, 17, 17);
+}
+
+
+/* Removes default browser spacing */
+.navbar * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* The main background bar */
+.navbar {
+  background-color: #2c3e50; /* Dark slate blue background */
+  padding: 15px 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Adds a subtle drop shadow */
+}
+
+.nav-links {
+  list-style: none; /* Removes bullet points */
+  display: flex;
+  justify-content: center; /* Centers the menu items horizontally */
+  align-items: center;     /* Centers the menu items vertically */
+  gap: 30px;               /* Adds equal space between each link */
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none; /* Removes the underline */
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 5px; /* Slightly rounded corners on hover */
+  transition: all 0.3s ease; /* Makes the hover effect smooth */
+}
+
+.nav-links a:hover {
+  background-color: #6e8194; /* Lighter background color */
+  color: #081b27;
+  box-shadow: 0px 4px 8px rgb(37, 37, 37);  
+          /* Changes text to a nice bright blue */
+}
+
+@media (max-width: 600px) {
+  .nav-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+
+.my_youtube{
+    display: flex;
+    justify-content: center; 
+ 
+
+
+}
+
+.ter-section{
+
+    height: 100%;
+    text-align: left;
+    color: rgb(193, 216, 203);
+    background-color:#33b796 ;
+    justify-items: center;
+    border-radius: 7px;
+    border : 1px solid rgb(18, 10, 1);
+    padding: 30px;
+
+
+}
+ .grid-section {
+        padding: 40px;
+        text-align: center;
+       
+
+ }
+ .g_box {
+    position: flex;
+    height: 100%;
+    background-color: #b3c7dd;
+    border-radius: 20px;
+
+ }
+
+
+ .grid-contener{
+        display: grid;
+        grid-template-columns: repeat(auto-fit ,minmax(250px,1fr));
+        column-gap: 20px;
+        row-gap: 20px;
+
+
+      }
+.grid-item{
+      
+        color: wheat;
+        height:200px;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+       /* box-shadow: 5px 5px 5px #c9d3da;*/
+        
+       
+       
+        
+      }
+ .grid-item img{
+ width: 100%;
+ height: 200px;
+ object-fit: cover;
+ border-radius: 20px;
+ border: #081b27;
+ padding: 5px;
+ margin-top: 20px;
+ 
+ } 
+ .grid-item p{
+    color: #bfcc13;
+ 
+    margin: -120px;
+ }
+ .grip-item-text{
+
+margin: 10px;
+color: #114160;
+
+ }   
+ .grip-item-text p:hover{
+    color: #bfcc13;
+
+
+ } 
+      
+   

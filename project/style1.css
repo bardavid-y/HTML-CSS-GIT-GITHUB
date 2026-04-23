@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #f6f8fa; 
+    color: #24292f;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d0d7de;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 { font-size: 2.5rem; color: #0969da; }
+header p { color: #57606a; font-size: 1.2rem; }
+
+.navbar {
+    background-color: #24292f; 
+    padding: 15px 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover { color: #57ab5a; }
+
+section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.first-section h2 { margin-bottom: 10px; font-size: 2rem; }
+.first-section > a {
+    display: inline-block;
+    margin: 20px 0;
+    color: #0969da;
+    text-decoration: none;
+    font-weight: 600;
+}
+.first-section > a:hover { text-decoration: underline; }
+
+.bu-wa { margin: 30px 0; display: flex; justify-content: center; gap: 15px; }
+
+.bu-wa .dark-btn {
+    background-color: #2da44e; 
+    border: 1px solid rgba(27, 31, 36, 0.15);
+    padding: 10px 20px;
+    color: white;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.bu-wa .dark-btn:hover { background-color: #2c974b;
+   box-shadow: 0px 4px 8px rgba(1, 1, 1, 0.2);
+}
+
+
+.bu-wa .yellow-btn {
+    background-color: #f6f8fa;
+    border: 1px solid #d0d7de;
+    color: #24292f;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.bu-wa .yellow-btn:hover { background-color: #f3f4f6; }
+
+.first-section img {
+    width: 60%;
+    border-radius: 20px;
+    box-shadow:  4px 12px #8414141a;
+    margin: 30px 0;
+    
+}
+
+.git-pic{
+   max-width:300%;
+
+}
+.git-explantion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+}
+
+.git-explantion p {
+    background-color: #f6f8fa;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #d0d7de;
+    color: #57606a;
+}
+
+.sec-section h2 { margin-bottom: 20px; }
+.explan-github p { text-align: left; margin-bottom: 30px; color: #57606a; }
+
