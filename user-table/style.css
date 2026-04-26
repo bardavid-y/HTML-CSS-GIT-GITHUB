@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Marmelad&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap");
+:root {
+  --primary-color: #5154ec;
+  --primary-hover: #5676b7;
+  --bg-color: #e4e4e4;
+  --bg-color-light: #ece7e7;
+  --text-main: #4e4a8f;
+  --border-color: #f4e9e9;
+  --gray-color: #676666;
+  --dark-gray-color: #595959;
+  --dark-gray-buttons: #9e9ff1;
+
+  /* status colors */
+
+  --status-Pending-text: #daa058;
+  --status-Active-text: #477548;
+  --status-Inactive-text: #7e7777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Marmelad", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color: var(--bg-color);
+  counter-reset: var(--text-main);
+  padding: 20px;
+}
+.deshbord-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.deshbord-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+  color: white;
+  padding: 10px 32px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+
+
+
+button.icon-btn {
+  background-color: var(--primary-color);
+  border: none;
+  color: var(--bg-color);
+  padding: 10px 10px;
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  background-color: var(--bg-color-light);
+  border-radius: 7px;
+  border: solid var(--border-color);
+  box-shadow: 0 7px 38px black;
+  overflow-y: auto;
+  max-height: 500px;
+}
+
+
+.users-table{
+width: 100%;
+border-collapse: collapse;
+text-align: left;
+
+}
+.users-table th{
+
+  background-color: var(--text-main);
+  color: var(--bg-color-light);
+  backdrop-filter: 8pxS;
+  padding: 10px;
+  border-bottom: solid 2px;
+  text-transform: uppercase;
+  font-size: 16px;
+  letter-spacing: 1px;
+
+}
+.users-table td{
+  padding: 10px;
+  border-bottom: 1px solid;
+  gap: 5ox;
+}
+.user-cell{
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+}
+.user-cell img{
+
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.user-cell :hover{
+  
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+
+}
+.user-info{
+  display: flex;
+  flex-direction: column;
+}
+.user-name{
+  color: black ;
+  font-size: 17px;
+}
+.user-email{
+color: var(--dark-gray-color);
+font-size: 16px;
+
+}
+.action-buttons{
+ background-color: ;
+
+}
+..badge {
+   padding: 3px 7px; 
+   border-radius: 15px;
+   border-radius: 15px;
+}
+
+.badge-active {
+    background-color: var(--status-Active-text);
+    color: var(--border-color);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.badge-pending {
+    background-color: var(--status-Pending-text);
+    color: var(--dark-gray-color);
+     padding: 10px;
+    border-radius: 10px;
+}
+
+.badge-inactive {
+    background-color: var(--status-Inactive-text);
+    color: var(--border-color);
+    padding: 10px;
+    border-radius: 10px;
+}

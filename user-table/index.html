@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Table</title>
+    <!--  -->
+    <link
+      rel="shortcut icon"
+      href="data:image/jpeg;base64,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"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="deshbord-container">
+      <header class="deshbord-header">
+        <h1>User Managment</h1>
+        <button class="btn-primary">Add New User +</button>
+      </header>
+      <!-- <div class="table-wrapper"></div> -->
+      <div class="table-wrapper">
+        <table class="users-table">
+          <thead>
+            <tr >
+              <th class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </th>
+              <th>User</th>
+              <th>Role</th>
+              <th>Status</th>
+              <th>Phone</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr class="tr-row">
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F2244af71ad0c25f2cb0a8efa167491fb.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Israel Israely</span>
+                    <span class="user-email">israely12@gmail.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Deveops Engineer</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>050565657</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2Fc33237da3438494d1abc67166196484e.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Sarah Cohen</span>
+                    <span class="user-email">sarah.c@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Frontend Developer</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>0521234567</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">David Levy</span>
+                    <span class="user-email">david.l@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Backend Developer</td>
+              <td><span class="badge-inactive">Inactive</span></td>
+              <td>0549876543</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Michal Chen</span>
+                    <span class="user-email">michal.ch@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Product Manager</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>0501112233</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Amit Malka</span>
+                    <span class="user-email">amit.m@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>System Administrator</td>
+              <td><span class="badge-pending">Pending</span></td>
+              <td>0534445566</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Noa Barak</span>
+                    <span class="user-email">noa.b@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>QA Engineer</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>0529998877</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Itay Katz</span>
+                    <span class="user-email">itay.k@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Security Specialist</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>0543332211</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Yael Golan</span>
+                    <span class="user-email">yael.g@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>UX/UI Designer</td>
+              <td><span class="badge-inactive">Inactive</span></td>
+              <td>0507776655</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Omer Dahan</span>
+                    <span class="user-email">omer.d@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Full Stack Developer</td>
+              <td><span class="badge-active">Active</span></td>
+              <td>0525554433</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="checkbox-col">
+                <input type="checkbox" class="custom-checkbox" />
+              </td>
+              <td>
+                <div class="user-cell">
+                  <img src="https://tabler.io/_next/image?url=%2Favatars%2Fdefault%2F8940e8ea369def14e82f05a5fee994b9.png&w=400&q=85&dpl=dpl_S4vYriuA9bsyL8zjWtFAamemB9fV" />
+                  <div class="user-info">
+                    <span class="user-name">Roni Shapira</span>
+                    <span class="user-email">roni.s@example.com</span>
+                  </div>
+                </div>
+              </td>
+              <td>Data Analyst</td>
+              <td><span class="badge-pending">Pending</span></td>
+              <td>0546667788</td>
+              <td>
+                <div class="action-buttons">
+                  <button class="icon-btn">
+                    <span class="edit-span">Edit</span>
+                  </button>
+                  <button class="icon-btn">
+                    <span class="delete-span">Delted</span>
+                  </button>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>
